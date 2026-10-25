@@ -44,6 +44,8 @@ App para organizar los apuntes de la facultad sobre el Google Drive del propio u
 [**sgf-gastos**](https://github.com/GuillermoGiles/sgf-gastos) — Sistema de gestión financiera multi-empresa. Arquitectura multi-tenant con bases de datos aisladas por unidad de negocio, enrutamiento dinámico de conexiones, lógica de agregación financiera con normalización multimoneda ARS/USD y políticas de row-level security por instancia.
 `PostgreSQL` `Supabase` `Next.js` `RLS`
 
+[el-prado-web](https://github.com/GuillermoGiles/el-prado-web) · [elpradoranchos.com](https://elpradoranchos.com) — Sitio para una tienda de ropa de Ranchos orientado a consultas por WhatsApp. Diseño mobile-first iterado con feedback del cliente, indicador de horario en tiempo real con zona horaria de Argentina, SEO local con datos estructurados (schema.org) y Lighthouse mobile 92+ en rendimiento y 100 en accesibilidad y SEO. Desarrollado con asistencia de IA. `Next.js` `TypeScript` `Tailwind CSS` `Vercel`
+
 [**cds-gastos**](https://github.com/GuillermoGiles/cds-gastos) — Registro y consolidación de gastos operativos en tiempo real. Ingesta de datos transaccionales, integración con API externa de cotizaciones para normalizar montos ARS/USD/BRL y generación automatizada de reportes exportables a Excel.
 `PostgreSQL` `Supabase` `Next.js` `DolarAPI`
 
