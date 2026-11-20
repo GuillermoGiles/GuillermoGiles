@@ -36,9 +36,6 @@ App para organizar los apuntes de la facultad sobre el Google Drive del propio u
 [**feedlot-bovino-db**](https://github.com/GuillermoGiles/feedlot-bovino-db) — Base de datos relacional en PostgreSQL (15 tablas, 3FN) y capa analítica para un establecimiento de engorde bovino. Calcula ganancia media diaria, conversión alimenticia y margen bruto por animal con CTEs y funciones de ventana. El análisis detecta un corral con 27 % de sobreconsumo de alimento por kilo producido. Incluye generador de dataset sintético reproducible y visualizaciones en Python.
 `PostgreSQL` `SQL` `pandas` `matplotlib`
 
-**San José (Gestión Automotriz)** — Sistema de gestión para un centro de lubricación y lavado de vehículos, desarrollado en equipo de 4 (UTN). A cargo del diseño y la normalización del modelo relacional, y de la optimización de consultas SQL para la gestión de turnos y clientes.
-`Python` `SQL` `Scrum` `Git`
-
 ## Sistemas en producción
 
 [**sgf-gastos**](https://github.com/GuillermoGiles/sgf-gastos) — Sistema de gestión financiera multi-empresa. Arquitectura multi-tenant con bases de datos aisladas por unidad de negocio, enrutamiento dinámico de conexiones, lógica de agregación financiera con normalización multimoneda ARS/USD y políticas de row-level security por instancia.
@@ -48,6 +45,8 @@ App para organizar los apuntes de la facultad sobre el Google Drive del propio u
 
 [**cds-gastos**](https://github.com/GuillermoGiles/cds-gastos) — Registro y consolidación de gastos operativos en tiempo real. Ingesta de datos transaccionales, integración con API externa de cotizaciones para normalizar montos ARS/USD/BRL y generación automatizada de reportes exportables a Excel.
 `PostgreSQL` `Supabase` `Next.js` `DolarAPI`
+
+[San José — Gestión Automotriz](https://github.com/GuillermoGiles/UTN-DS26-Grupo-4) · [sgi-sanjose.onrender.com](https://sgi-sanjose.onrender.com) — Sistema de gestión para un lavadero y lubricentro que trabajaba con cuadernos: turnos online, historial por vehículo, recordatorios de service por mail, stock con descuento automático de insumos según cada servicio y panel de caja para el administrador. Desarrollado en un equipo de 4 (UTN) con Scrum y Git Flow; a cargo del backend, del diseño y la normalización del modelo relacional y de la configuración base de testing. El proyecto suma 257 tests automatizados, CI y deploy automático. `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `React` `Docker` `Vitest`
 
 ## Herramientas para estudiar
 
