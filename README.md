@@ -3,7 +3,7 @@
 **Datos, backend y desarrollo full-stack** · Estudiante avanzado de Ingeniería en Sistemas de Información (UTN FRLP) · La Plata, Argentina
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-guillermogiles-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/guillermogiles)
-[![Email](https://img.shields.io/badge/Email-guille123giles%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:guille123giles@gmail.com)
+[![Email](https://img.shields.io/badge/Email-guillermo.giles%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:guillermo.giles@outlook.com)
 ![Inglés](https://img.shields.io/badge/Ingl%C3%A9s-B2%20Cambridge%20FCE-555?style=flat-square)
 
 Trabajo con datos de punta a punta: diseño y normalizo bases relacionales, escribo las consultas analíticas que las explotan, construyo los pipelines que las alimentan y analizo los resultados con estadística aplicada. También desarrollo aplicaciones web completas, desde el modelo de datos hasta la interfaz, y tengo experiencia con clientes reales en producción.
