@@ -10,7 +10,7 @@ Trabajo con datos de punta a punta: diseño y normalizo bases relacionales, escr
 
 ---
 
-## Proyecto destacado
+## Proyectos destacados
 
 ### [Mochi](https://github.com/GuillermoGiles/mochi) · [mochi-facu.vercel.app](https://mochi-facu.vercel.app)
 
@@ -25,6 +25,18 @@ App para organizar los apuntes de la facultad sobre el Google Drive del propio u
 `TypeScript` `React` `Vite` `Tailwind CSS` `Vercel Functions` `Google Drive API` `OAuth 2.0` `Gemini API` `PWA`
 
 <a href="https://github.com/GuillermoGiles/mochi"><img src="https://raw.githubusercontent.com/GuillermoGiles/mochi/main/docs/capturas/materia.png" alt="Mochi" width="720" /></a>
+
+### [ai-invoice-matching](https://github.com/GuillermoGiles/ai-invoice-matching)
+
+Sistema de *three-way matching* de facturas de proveedores (factura contra orden de compra y remitos de recepción) para un área de cuentas a pagar. Lo construí en una semana como challenge técnico para un rol de Forward Deployed Engineer, con un cliente simulado: antes de programar le hice 11 preguntas y sus respuestas cambiaron reglas clave del sistema.
+
+- **"La IA lee, el código decide":** la IA solo transcribe la factura (PDF o imagen) y un motor de reglas determinístico decide *Auto-Pay*, *Held* o *Rejected* y explica el motivo. Precisión de extracción medida contra un ground truth armado a mano: 99,6 % por campo.
+- **Revisión humana con tres roles:** carga, analista y manager. Los overrides por encima de USD 5.000 escalan al manager, y ante un dato ilegible o dudoso la factura nunca se paga sola.
+- **Auditoría inmutable:** cada decisión, automática o humana, queda registrada con los parámetros y los datos de referencia que se usaron.
+- **Deploy en Azure:** Container Apps, PostgreSQL, Blob Storage y Managed Identity, con CI/CD en GitHub Actions vía OIDC (sin secretos guardados) y 380 tests.
+- README con la arquitectura completa y un *decision log* de cada pregunta al cliente, su respuesta y la decisión tomada.
+
+`Python` `FastAPI` `PostgreSQL` `Next.js` `TypeScript` `Azure OpenAI` `Azure Container Apps` `GitHub Actions` `pytest`
 
 ---
 
@@ -76,7 +88,7 @@ App para organizar los apuntes de la facultad sobre el Google Drive del propio u
 | **Análisis con Python** | pandas · NumPy · SciPy · matplotlib · Streamlit · ajuste de modelos no lineales · bootstrap · series temporales |
 | **Backend e integración** | FastAPI · REST APIs · OAuth 2.0 · funciones serverless · Asyncio · Docker · pytest |
 | **Frontend** | TypeScript · React · Next.js · Vite · Tailwind CSS · PWA |
-| **Cloud e IA** | Supabase · Vercel · Google Drive API · Google Gemini API · Git |
+| **Cloud e IA** | Azure (Container Apps, PostgreSQL, Blob Storage, Azure OpenAI) · GitHub Actions · Supabase · Vercel · Google Drive API · Google Gemini API · Git |
 
 ## Formación
 
